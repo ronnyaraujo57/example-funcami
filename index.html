@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundación FUDCAMI - Maquetado Visual</title>
+
+    <!-- Favicon - Reemplazar con el ícono de la paloma o las manos -->
+    <link rel="icon" href="https://placehold.co/32x32/005a9e/ffffff?text=F">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- VARIABLES Y ESTILOS GLOBALES --- */
+        :root {
+            --color-primario-azul: #005a9e;
+            --color-primario-verde: #2a8c4a;
+            --color-acento-dorado: #bfa623;
+            --color-texto: #333;
+            --color-texto-claro: #f8f9fa;
+            --color-fondo-seccion: #f8f9fa;
+            --fuente-principal: 'Poppins', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--fuente-principal);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-weight: 700;
+            color: var(--color-primario-azul);
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primario {
+            background-color: var(--color-acento-dorado);
+            color: white;
+        }
+
+        .btn-primario:hover {
+            background-color: #a6901e;
+            transform: translateY(-2px);
+        }
+
+        .btn-secundario {
+            background-color: var(--color-primario-verde);
+            color: white;
+        }
+
+        .btn-secundario:hover {
+            background-color: #216d3b;
+            transform: translateY(-2px);
+        }
+
+
+        /* --- HEADER / CABECERA --- */
+        /* Replicar en WordPress con el "Header Builder" del tema Astra */
+        .header {
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            max-width: 250px;
+            /* Ajustar según el tamaño del logo */
+        }
+
+        .logo img {
+            width: 100%;
+            height: auto;
+        }
+
+        .nav-menu ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-menu ul li {
+            margin-left: 25px;
+        }
+
+        .nav-menu ul li a {
+            text-decoration: none;
+            color: var(--color-texto);
+            font-weight: 600;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        .nav-menu ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--color-primario-azul);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu ul li a:hover::after {
+            width: 100%;
+        }
+
+        .language-switcher a {
+            display: flex;
+            align-items: center;
+            font-size: 0.9rem;
+        }
+
+        .language-switcher img {
+            width: 20px;
+            margin-right: 5px;
+        }
+
+        /* --- HERO SECTION / SECCIÓN PRINCIPAL --- */
+        /* Replicar en Elementor con una Sección de 1 columna, fondo de imagen y widgets de 'Encabezado', 'Editor de texto' y 'Botón' */
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://placehold.co/1920x1080/cccccc/ffffff?text=Imagen+de+la+Comunidad');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+        }
+
+        /* --- QUIÉNES SOMOS --- */
+        /* Replicar en Elementor con una Sección y widgets de 'Encabezado' y 'Editor de texto'. Para los valores, usar el widget 'Caja de icono' */
+        .quienes-somos {
+            background-color: var(--color-fondo-seccion);
+        }
+
+        .quienes-somos-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .quienes-somos-content h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .valores-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .valor-item {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .valor-item i {
+            font-size: 2.5rem;
+            color: var(--color-primario-verde);
+            margin-bottom: 15px;
+        }
+
+        .valor-item h4 {
+            font-size: 1.2rem;
+            color: var(--color-primario-azul);
+            margin-bottom: 10px;
+        }
+
+        /* --- QUÉ HACEMOS --- */
+        /* Replicar en Elementor con una Sección y el widget 'Caja de icono' o 'Caja de imagen' para cada programa */
+        .que-hacemos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .programa-card {
+            background-color: var(--color-fondo-seccion);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .programa-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .programa-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .programa-card-content {
+            padding: 30px;
+        }
+
+        .programa-card-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        /* --- NOTICIAS Y EVENTOS --- */
+        /* Replicar en Elementor con el widget 'Entradas' (Posts) */
+        .noticias {
+            background-color: var(--color-fondo-seccion);
+        }
+
+        .noticias-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .noticia-card {
+            background-color: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .noticia-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .noticia-card-content {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .noticia-card-content .fecha {
+            font-size: 0.8rem;
+            color: #777;
+            margin-bottom: 10px;
+        }
+
+        .noticia-card-content h4 {
+            font-size: 1.2rem;
+            color: var(--color-primario-azul);
+            margin-bottom: 15px;
+            flex-grow: 1;
+        }
+
+        .noticia-card-content a {
+            color: var(--color-primario-verde);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .noticia-card-content a:hover {
+            text-decoration: underline;
+        }
+
+
+        /* --- CÓMO AYUDAR --- */
+        /* Replicar en Elementor con una Sección, widgets de 'Encabezado', 'Editor de texto' y 'Botón' */
+        .como-ayudar {
+            text-align: center;
+        }
+
+        .ayudar-opciones {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 60px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .opcion-ayuda {
+            background-color: var(--color-fondo-seccion);
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        .opcion-ayuda i {
+            font-size: 3rem;
+            color: var(--color-primario-azul);
+            margin-bottom: 20px;
+        }
+
+        .opcion-ayuda h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .opcion-ayuda p {
+            margin-bottom: 30px;
+        }
+
+        /* --- FOOTER / PIE DE PÁGINA --- */
+        /* Replicar en WordPress con el "Footer Builder" del tema Astra o de Elementor Pro */
+        .footer {
+            background-color: #2c3e50;
+            color: var(--color-texto-claro);
+            padding-top: 60px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            padding-bottom: 40px;
+        }
+
+        .footer-col h4 {
+            color: white;
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-col h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--color-acento-dorado);
+        }
+
+        .footer-col p,
+        .footer-col ul li {
+            margin-bottom: 10px;
+            font-size: 0.95rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col a {
+            color: var(--color-texto-claro);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-col a:hover {
+            color: var(--color-acento-dorado);
+        }
+
+        .social-icons a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            text-align: center;
+            line-height: 40px;
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            background-color: var(--color-primario-azul);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9rem;
+        }
+
+        /* --- RESPONSIVE DESIGN --- */
+        @media (max-width: 992px) {
+            h2 {
+                font-size: 2rem;
+            }
+
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+
+            .noticias-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                /* En un sitio real, aquí iría un menú hamburguesa */
+            }
+
+            .quienes-somos-content {
+                grid-template-columns: 1fr;
+            }
+
+            .ayudar-opciones {
+                grid-template-columns: 1fr;
+            }
+
+            .noticias-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .footer-col h4::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ======================= HEADER ======================= -->
+    <header class="header">
+        <div class="container">
+            <!-- Reemplazar 'src' con la URL del logo en formato PNG transparente -->
+            <a href="#" class="logo">
+                <img src="https://i.imgur.com/GqNqj2a.png" alt="Logo FUDCAMI"
+                    onerror="this.onerror=null;this.src='https://placehold.co/250x60/005a9e/ffffff?text=FUDCAMI';">
+            </a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                    <li><a href="#que-hacemos">Qué Hacemos</a></li>
+                    <li><a href="#noticias">Noticias</a></li>
+                    <li><a href="#ayudar">Cómo Ayudar</a></li>
+                    <li><a href="#" class="btn btn-primario">Donar</a></li>
+                    <!-- Elemento para cambiar de idioma. Replicar con el widget de TranslatePress o Polylang -->
+                    <li class="language-switcher">
+                        <a href="#">
+                            <img src="https://placehold.co/20x20/cccccc/000000?text=EN" alt="Bandera Ingles">
+                            <span>EN</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ======================= HERO SECTION ======================= -->
+        <section class="hero" id="inicio">
+            <div class="container">
+                <div class="hero-content">
+                    <!-- Widget 'Encabezado' en Elementor -->
+                    <h1>Transformando Vidas a Través de la Educación</h1>
+                    <!-- Widget 'Editor de texto' en Elementor -->
+                    <p>Nuestra misión es promover el desarrollo de las personas más empobrecidas y generar nuevas
+                        oportunidades a través de la educación, la capacitación y el apoyo humanitario.</p>
+                    <!-- Widget 'Botón' en Elementor -->
+                    <a href="#que-hacemos" class="btn btn-secundario">Conoce Nuestros Proyectos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= QUIÉNES SOMOS ======================= -->
+        <section class="quienes-somos" id="quienes-somos">
+            <div class="container">
+                <h2>Nuestra Esencia</h2>
+                <div class="quienes-somos-content">
+                    <div class="mision">
+                        <!-- Widget 'Encabezado' -->
+                        <h3>Misión</h3>
+                        <!-- Widget 'Editor de texto' -->
+                        <p>Convencidos de que sólo a través de la educación promovemos el desarrollo de las personas,
+                            garantizamos el acceso a las ayudas en general, focalizando nuestros proyectos en enseñanza
+                            técnica, salud y seguridad alimentaria.</p>
+                    </div>
+                    <div class="vision">
+                        <!-- Widget 'Encabezado' -->
+                        <h3>Visión</h3>
+                        <!-- Widget 'Editor de texto' -->
+                        <p>Ser una organización de amor y ayudas mutuas reconocida por el impacto de nuestras
+                            actuaciones en el bienestar y el desarrollo de las comunidades con las que trabajamos, así
+                            como la integridad de los niños.</p>
+                    </div>
+                </div>
+
+                <div class="valores-grid">
+                    <!-- Para cada valor, usar un widget 'Caja de icono' en Elementor -->
+                    <div class="valor-item">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <h4>Solidaridad</h4>
+                        <p>Construimos un enfoque basado en Derechos Humanos para erradicar la desigualdad.</p>
+                    </div>
+                    <div class="valor-item">
+                        <i class="fas fa-hands-helping"></i>
+                        <h4>Compromiso</h4>
+                        <p>Actuamos comprometidos con todo ser humano sin importar credo, raza, ni color.</p>
+                    </div>
+                    <div class="valor-item">
+                        <i class="fas fa-star"></i>
+                        <h4>Excelencia</h4>
+                        <p>Aseguramos la consecución de nuestros objetivos con calidad y optimización de recursos.</p>
+                    </div>
+                    <div class="valor-item">
+                        <i class="fas fa-users"></i>
+                        <h4>Unidad</h4>
+                        <p>Creemos en el trabajo en equipo y la colaboración para potenciar sinergias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= QUÉ HACEMOS ======================= -->
+        <section class="que-hacemos" id="que-hacemos">
+            <div class="container">
+                <h2>Nuestros Programas</h2>
+                <div class="que-hacemos-grid">
+                    <!-- Para cada programa, usar un widget 'Caja de imagen' en Elementor -->
+                    <div class="programa-card">
+                        <img src="https://placehold.co/600x400/2a8c4a/ffffff?text=Educación"
+                            alt="Programa de Educación">
+                        <div class="programa-card-content">
+                            <h3>Educación y Capacitación</h3>
+                            <p>Ofrecemos cursos técnicos y diplomados para jóvenes y adultos, abriendo puertas a nuevas
+                                oportunidades laborales.</p>
+                        </div>
+                    </div>
+                    <div class="programa-card">
+                        <img src="https://placehold.co/600x400/005a9e/ffffff?text=Salud" alt="Programa de Salud">
+                        <div class="programa-card-content">
+                            <h3>Apoyo a la Salud</h3>
+                            <p>Realizamos jornadas de salud y prevención para garantizar el bienestar físico y mental de
+                                la comunidad.</p>
+                        </div>
+                    </div>
+                    <div class="programa-card">
+                        <img src="https://placehold.co/600x400/bfa623/ffffff?text=Alimentos"
+                            alt="Programa de Alimentos">
+                        <div class="programa-card-content">
+                            <h3>Seguridad Alimentaria</h3>
+                            <p>Desarrollamos proyectos para asegurar que las familias más vulnerables tengan acceso a
+                                una nutrición adecuada.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= NOTICIAS Y EVENTOS ======================= -->
+        <section class="noticias" id="noticias">
+            <div class="container">
+                <h2>Últimas Noticias</h2>
+                <!-- Replicar esta sección con el widget 'Entradas' (Posts) de Elementor -->
+                <div class="noticias-grid">
+                    <div class="noticia-card">
+                        <img src="https://placehold.co/600x400/cccccc/ffffff?text=Evento+1" alt="Noticia 1">
+                        <div class="noticia-card-content">
+                            <span class="fecha">01 AGOSTO, 2025</span>
+                            <h4>Exitosa Jornada de Capacitación en Ofimática</h4>
+                            <a href="#">Leer más &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="noticia-card">
+                        <img src="https://placehold.co/600x400/cccccc/ffffff?text=Evento+2" alt="Noticia 2">
+                        <div class="noticia-card-content">
+                            <span class="fecha">25 JULIO, 2025</span>
+                            <h4>FUDCAMI entrega donativos a familias en Villas Agrícolas</h4>
+                            <a href="#">Leer más &rarr;</a>
+                        </div>
+                    </div>
+                    <div class="noticia-card">
+                        <img src="https://placehold.co/600x400/cccccc/ffffff?text=Evento+3" alt="Noticia 3">
+                        <div class="noticia-card-content">
+                            <span class="fecha">15 JULIO, 2025</span>
+                            <h4>Anunciamos nueva alianza para el programa de salud</h4>
+                            <a href="#">Leer más &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= CÓMO AYUDAR ======================= -->
+        <section class="como-ayudar" id="ayudar">
+            <div class="container">
+                <h2>Únete a Nuestra Causa</h2>
+                <p style="max-width: 700px; margin: 0 auto;">Tu apoyo es fundamental para continuar nuestra labor. Hay
+                    muchas formas de contribuir y generar un impacto positivo.</p>
+                <div class="ayudar-opciones">
+                    <!-- Usar widgets de 'Encabezado', 'Editor de texto' y 'Botón' en Elementor -->
+                    <div class="opcion-ayuda">
+                        <i class="fas fa-donate"></i>
+                        <h3>Haz una Donación</h3>
+                        <p>Cada aporte, sin importar el monto, nos ayuda a financiar nuestros programas y llegar a más
+                            personas.</p>
+                        <a href="#" class="btn btn-primario">Donar Ahora</a>
+                    </div>
+                    <div class="opcion-ayuda">
+                        <i class="fas fa-handshake-angle"></i>
+                        <h3>Sé Voluntario</h3>
+                        <p>Tu tiempo y talento son invaluables. Únete a nuestro equipo y vive la experiencia de ayudar
+                            directamente.</p>
+                        <a href="#" class="btn btn-secundario">Contáctanos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================= FOOTER ======================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Sobre FUDCAMI</h4>
+                    <p>Somos una fundación dedicada a la capacitación y ayudas comunitarias, enfocada en transformar
+                        vidas a través de la educación y el apoyo integral.</p>
+                    <img src="https://i.imgur.com/GqNqj2a.png" alt="Logo FUDCAMI Blanco"
+                        style="max-width: 200px; margin-top: 15px; filter: brightness(0) invert(1);"
+                        onerror="this.onerror=null;this.src='https://placehold.co/200x50/ffffff/000000?text=FUDCAMI';">
+                </div>
+                <div class="footer-col">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                        <li><a href="#que-hacemos">Programas</a></li>
+                        <li><a href="#noticias">Noticias</a></li>
+                        <li><a href="#ayudar">Cómo Ayudar</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> fundacionfudcami@gmail.com</li>
+                        <li><i class="fab fa-whatsapp"></i> +1 778-513-2189</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Santo Domingo, Rep. Dominicana</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Fundación FUDCAMI. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
